@@ -11,6 +11,12 @@ class SecurePage extends Page {
     get appLogo () {
         return $('.app_logo');
     }
+    get lockedError () {
+        return $('[data-test="error"]');
+    }
+    get invalidError () {
+        return $('[data-test="error"]');
+    }
 }
 
 export default new SecurePage();
